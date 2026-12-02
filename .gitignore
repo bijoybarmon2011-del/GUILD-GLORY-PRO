@@ -1,9 +1,0 @@
-users.json
-devices.json
-coupons.json
-clan_state.json
-clan_history.json
-*.db
-.env
-__pycache__/
-*.pyc
